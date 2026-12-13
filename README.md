@@ -1,12 +1,10 @@
 СТАТУС: РАБОТАЕТ
 
-**Обновил 19.11.26;** 7.42
+**Обновил 13.12.26;** 7.42
 
 **Если не качает, тогда включи ВПН**
 
-скачать: https://www.mediafire.com/file/hl7jdatgrl4hg89/d2p191126.zip/file
-
-исправил иллюзии морфа 01.12.26 скачать: https://www.mediafire.com/file/f62780hwnujlx7q/d2p011226.zip/file
+скачать: https://www.mediafire.com/file/4s4hgsxjvnel2if/d2p131226.zip/file
 
 1) ВБЕ (видит враг) загорается красный круг;
 2) бара = синий круг
