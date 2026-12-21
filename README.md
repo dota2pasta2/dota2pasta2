@@ -4,7 +4,7 @@
 
 **Если не качает, тогда включи ВПН**
 
-скачать: https://www.mediafire.com/file/n8j80nu0vkpqinw/d2p211226.zip/file
+скачать: https://www.mediafire.com/file/k51zta4g2ahqqaz/d2p211226.zip/file
 
 1) ВБЕ (видит враг) загорается красный круг;
 2) бара = синий круг
